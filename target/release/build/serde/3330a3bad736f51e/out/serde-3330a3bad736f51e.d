@@ -1,0 +1,14 @@
+/home/dev/Documentos/Proyectos/boletines-worker/target/release/build/serde/3330a3bad736f51e/out/serde-3330a3bad736f51e.d: /home/dev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /home/dev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /home/dev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /home/dev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /home/dev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /home/dev/Documentos/Proyectos/boletines-worker/target/release/build/serde/55ac68a0f723b8a6/out/private.rs
+
+/home/dev/Documentos/Proyectos/boletines-worker/target/release/build/serde/3330a3bad736f51e/out/libserde-3330a3bad736f51e.rlib: /home/dev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /home/dev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /home/dev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /home/dev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /home/dev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /home/dev/Documentos/Proyectos/boletines-worker/target/release/build/serde/55ac68a0f723b8a6/out/private.rs
+
+/home/dev/Documentos/Proyectos/boletines-worker/target/release/build/serde/3330a3bad736f51e/out/libserde-3330a3bad736f51e.rmeta: /home/dev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /home/dev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /home/dev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /home/dev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /home/dev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /home/dev/Documentos/Proyectos/boletines-worker/target/release/build/serde/55ac68a0f723b8a6/out/private.rs
+
+/home/dev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs:
+/home/dev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs:
+/home/dev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs:
+/home/dev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs:
+/home/dev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs:
+/home/dev/Documentos/Proyectos/boletines-worker/target/release/build/serde/55ac68a0f723b8a6/out/private.rs:
+
+# env-dep:OUT_DIR=/home/dev/Documentos/Proyectos/boletines-worker/target/release/build/serde/55ac68a0f723b8a6/out
