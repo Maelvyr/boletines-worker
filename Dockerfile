@@ -16,6 +16,7 @@ RUN apt-get update \
      fonts-crosextra-caladea \
      fonts-dejavu-core \
      fonts-freefont-ttf \
+     poppler-utils \
   && rm -rf /var/lib/apt/lists/*
 COPY --from=builder /app/target/release/boletines-worker /usr/local/bin/boletines-worker
 ENV PORT=10000
